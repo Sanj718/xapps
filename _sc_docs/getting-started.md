@@ -35,9 +35,11 @@ Click **Create rule**, pick a section from your storefront using the visual sect
 
 Visit your store to see the rule in action. Rules evaluate the moment the page loads, and cart-based conditions re-check automatically as the cart changes — no reload needed for those. Location, customer, and page conditions are read once per page load, so a change like logging in mid-session needs a page reload to be picked up.
 
+To see what a different visitor gets — another country, device, or a logged-in VIP — use **Preview as visitor** on the dashboard.
+
 ## Next Steps
 
 - [Creating Rules]({{ '/sc-docs/rules/' | relative_url }}) — section picker, actions, and AND/OR logic
 - [Conditions Reference]({{ '/sc-docs/conditions/' | relative_url }}) — full list of available conditions
-- [Scheduling]({{ '/sc-docs/scheduling/' | relative_url }}) — show or hide sections by date and time
+- [Scheduling]({{ '/sc-docs/scheduling/' | relative_url }}) — switch rules on and off by date and time
 - [Plans]({{ '/sc-docs/plans/' | relative_url }}) — Free vs Pro · $5.99/mo with 7-day free trial

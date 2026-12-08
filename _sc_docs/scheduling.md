@@ -5,27 +5,37 @@ order: 4
 layout: sc-docs
 ---
 
-Rules can be scheduled to only be active during a specific time window. When a rule is outside its schedule it has no effect — the section behaves as if the rule doesn't exist. Scheduling is a **Pro** feature — see [Plans Comparison]({{ '/sc-docs/plans/' | relative_url }}).
+A schedule switches a **whole rule** on and off by date and time. Scheduling is a **Pro** feature — see [Plans Comparison]({{ '/sc-docs/plans/' | relative_url }}).
 
 ## Setting a Schedule
 
-When creating or editing a rule, enable **Schedule** and configure the window:
+When creating or editing a rule, turn on **Schedule** and set the window:
 
 | Option | Behaviour |
 |---|---|
-| **Start date only** | Rule is active from the start date/time onwards (no end) |
-| **End date only** | Rule is active until the end date/time (no start) |
-| **Start + end date** | Rule is active between the two dates (inclusive) |
+| **Start date + time** | The rule is active from that moment onwards |
+| **Start + end date and time** | The rule is active between the two moments (inclusive) |
 
-Times are entered and evaluated in **your store's timezone**, not your browser's — the app shows your shop's timezone next to the date fields so what you enter is unambiguous.
+Times are entered and evaluated in **your store's timezone**, not your browser's — the app shows your store's timezone next to the time fields.
+
+## What happens outside the schedule
+
+Outside its schedule the rule **does nothing**, and the section appears as it does in your theme — usually visible. This matters for **Show if** rules:
+
+| Rule | Inside the schedule | Outside the schedule |
+|---|---|---|
+| "**Hide** banner if country is US", Nov 24–30 | Hidden for US visitors | Visible to everyone |
+| "**Show** banner if country is US", Nov 24–30 | Shown only to US visitors | **Visible to everyone** |
+
+To show a section **only** during a time window, use the [Day & time condition]({{ '/sc-docs/conditions/' | relative_url }}) instead — for example "Show if Day & time is Sat, Sun 09:00–10:00". Outside the window the condition doesn't match, so the section stays hidden.
 
 ## Use Cases
 
-- Show a sale banner only during a promotional period
-- Hide a "coming soon" section after a product launches
-- Display a seasonal offer between specific dates
+- Hide a free-shipping banner while shipping is paused over the holidays
+- Run a campaign rule only during Black Friday week, without editing it at midnight
+- Switch to a post-launch layout once a launch date passes
 
 ## Notes
 
-- A rule with scheduling enabled but outside its active window is silently skipped — the section behaves as if no rule exists for that period.
-- For time-critical logic (e.g. exact launch seconds), use Shopify's native metafield or script editor tooling instead.
+- Schedules are checked when each page loads, so a page left open across the start or end updates on the next page load.
+- To repeat every week (weekdays only, business hours), use the Day & time condition — schedules don't repeat.
