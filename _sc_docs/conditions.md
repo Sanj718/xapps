@@ -3,11 +3,12 @@ title: Conditions Reference
 category: Conditions
 order: 3
 layout: sc-docs
+redirect_from: /sc-docs/conditions/
 ---
 
 Conditions are the criteria that determine whether a rule's action fires. Each rule can have one or more conditions combined with AND or OR logic.
 
-Conditions marked **Pro** require the [Pro plan]({{ '/sc-docs/plans/' | relative_url }}).
+Conditions marked **Pro** require the [Pro plan]({{ '/section-conditions-plus/docs/plans/' | relative_url }}).
 
 ## Markets
 
@@ -67,7 +68,7 @@ Conditions marked **Pro** require the [Pro plan]({{ '/sc-docs/plans/' | relative
 |---|---|---|
 | **Day & time** | is / is not | Pick days of the week and a **From / To** time (e.g. Sat, Sun 09:00–10:00). Uses your store's timezone; the To minute is included. To must be later than From on the same day |
 
-Use **Day & time** when a section should appear (or disappear) only at certain times — for example "Show the live-chat banner if Day & time is Mon–Fri 09:00–17:00". Outside the window the condition doesn't match, so a "Show if" rule hides the section. This differs from a [schedule]({{ '/sc-docs/scheduling/' | relative_url }}), which switches the whole rule on and off.
+Use **Day & time** when a section should appear (or disappear) only at certain times — for example "Show the live-chat banner if Day & time is Mon–Fri 09:00–17:00". Outside the window the condition doesn't match, so a "Show if" rule hides the section. This differs from a [schedule]({{ '/section-conditions-plus/docs/scheduling/' | relative_url }}), which switches the whole rule on and off.
 
 ## Notes
 

@@ -8,6 +8,7 @@ google_analytics: G-F9BYNNKRNV
 plugins:
   - jekyll-seo-tag
   - jekyll-sitemap
+  - jekyll-redirect-from
 
 keep_files:
   - pagefind
@@ -18,4 +19,4 @@ collections:
     permalink: /docs/:path/
   sc_docs:
     output: true
-    permalink: /sc-docs/:path/
+    permalink: /section-conditions-plus/docs/:path/

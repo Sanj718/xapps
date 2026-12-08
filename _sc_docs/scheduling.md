@@ -3,9 +3,10 @@ title: Scheduling
 category: Rules
 order: 4
 layout: sc-docs
+redirect_from: /sc-docs/scheduling/
 ---
 
-A schedule switches a **whole rule** on and off by date and time. Scheduling is a **Pro** feature — see [Plans Comparison]({{ '/sc-docs/plans/' | relative_url }}).
+A schedule switches a **whole rule** on and off by date and time. Scheduling is a **Pro** feature — see [Plans Comparison]({{ '/section-conditions-plus/docs/plans/' | relative_url }}).
 
 ## Setting a Schedule
 
@@ -27,7 +28,7 @@ Outside its schedule the rule **does nothing**, and the section appears as it do
 | "**Hide** banner if country is US", Nov 24–30 | Hidden for US visitors | Visible to everyone |
 | "**Show** banner if country is US", Nov 24–30 | Shown only to US visitors | **Visible to everyone** |
 
-To show a section **only** during a time window, use the [Day & time condition]({{ '/sc-docs/conditions/' | relative_url }}) instead — for example "Show if Day & time is Sat, Sun 09:00–10:00". Outside the window the condition doesn't match, so the section stays hidden.
+To show a section **only** during a time window, use the [Day & time condition]({{ '/section-conditions-plus/docs/conditions/' | relative_url }}) instead — for example "Show if Day & time is Sat, Sun 09:00–10:00". Outside the window the condition doesn't match, so the section stays hidden.
 
 ## Use Cases
 

@@ -1,6 +1,6 @@
 <header>
-  {% if page.url contains 'section-conditions-plus' or page.url contains 'sc-docs' %}
-  <a href="{{ '/section-conditions-plus.html' | relative_url }}" class="logo"
+  {% if page.url contains 'section-conditions-plus' %}
+  <a href="{{ '/section-conditions-plus/' | relative_url }}" class="logo"
   {% else %}
   <a href="{{ '/' | relative_url }}" class="logo"
   {% endif %}
@@ -15,16 +15,16 @@
   >
   <div class="header-right">
     <nav>
-      {% if page.url contains 'section-conditions-plus' or page.url contains 'sc-docs' %}
-      <a href="{{ '/section-conditions-plus-docs.html' | relative_url }}">docs</a>
+      {% if page.url contains 'section-conditions-plus' %}
+      <a href="{{ '/section-conditions-plus/docs/' | relative_url }}">docs</a>
       {% else %}
       <a href="{{ '/docs.html' | relative_url }}">docs</a>
       {% endif %}
       <a href="{{ '/contact.html' | relative_url }}">contact</a>
     </nav>
-    {% unless page.url contains 'section-conditions-plus' or page.url contains 'sc-docs' %}
+    {% unless page.url contains 'section-conditions-plus' %}
     <a
-      href="{{ '/section-conditions-plus.html' | relative_url }}"
+      href="{{ '/section-conditions-plus/' | relative_url }}"
       class="app-link"
     >
       <img
