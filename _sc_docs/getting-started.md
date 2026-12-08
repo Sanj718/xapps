@@ -3,6 +3,7 @@ title: Installation & Setup
 category: Getting Started
 order: 1
 layout: sc-docs
+redirect_from: /sc-docs/getting-started/
 ---
 
 Get up and running with Section Conditions + on your Shopify store.
@@ -39,7 +40,7 @@ To see what a different visitor gets — another country, device, or a logged-in
 
 ## Next Steps
 
-- [Creating Rules]({{ '/sc-docs/rules/' | relative_url }}) — section picker, actions, and AND/OR logic
-- [Conditions Reference]({{ '/sc-docs/conditions/' | relative_url }}) — full list of available conditions
-- [Scheduling]({{ '/sc-docs/scheduling/' | relative_url }}) — switch rules on and off by date and time
-- [Plans]({{ '/sc-docs/plans/' | relative_url }}) — Free vs Pro · $5.99/mo with 7-day free trial
+- [Creating Rules]({{ '/section-conditions-plus/docs/rules/' | relative_url }}) — section picker, actions, and AND/OR logic
+- [Conditions Reference]({{ '/section-conditions-plus/docs/conditions/' | relative_url }}) — full list of available conditions
+- [Scheduling]({{ '/section-conditions-plus/docs/scheduling/' | relative_url }}) — switch rules on and off by date and time
+- [Plans]({{ '/section-conditions-plus/docs/plans/' | relative_url }}) — Free vs Pro · $5.99/mo with 7-day free trial

@@ -3,6 +3,7 @@ title: Developer Reference
 category: Developers
 order: 7
 layout: sc-docs
+redirect_from: /sc-docs/developers/
 ---
 
 Technical details for theme developers and agencies working on a store that uses Section Conditions +.

@@ -58,7 +58,7 @@
             <ul>
               {% for doc in sorted_docs %}
                 {% if doc.category == cat %}
-                <li><a href="{{ doc.url | relative_url }}" {% if page.url == doc.url or page.url == '/sc-docs/' and doc.slug == 'getting-started' or page.url == '/section-conditions-plus-docs.html' and doc.slug == 'getting-started' %}class="docs-sidebar__active"{% endif %}>{{ doc.title }}</a></li>
+                <li><a href="{{ doc.url | relative_url }}" {% if page.url == doc.url or page.url == '/section-conditions-plus/docs/' and doc.slug == 'getting-started' %}class="docs-sidebar__active"{% endif %}>{{ doc.title }}</a></li>
                 {% endif %}
               {% endfor %}
             </ul>
@@ -73,7 +73,7 @@
           <ul>
             {% for doc in sorted_docs %}
               {% if doc.category == cat %}
-              <li><a href="{{ doc.url | relative_url }}" {% if page.url == doc.url or page.url == '/sc-docs/' and doc.slug == 'getting-started' or page.url == '/section-conditions-plus-docs.html' and doc.slug == 'getting-started' %}class="docs-sidebar__active"{% endif %}>{{ doc.title }}</a></li>
+              <li><a href="{{ doc.url | relative_url }}" {% if page.url == doc.url or page.url == '/section-conditions-plus/docs/' and doc.slug == 'getting-started' %}class="docs-sidebar__active"{% endif %}>{{ doc.title }}</a></li>
               {% endif %}
             {% endfor %}
           </ul>

@@ -3,6 +3,7 @@ title: Creating Rules
 category: Rules
 order: 2
 layout: sc-docs
+redirect_from: /sc-docs/rules/
 ---
 
 A rule ties one or more sections or blocks to a set of conditions that control whether they are shown or hidden.
@@ -80,4 +81,4 @@ Only your rules are simulated — the rest of the page (prices, customer account
 
 ## Free Plan Limit
 
-The free plan supports **1 active rule with 1 condition**, targeting one section. Upgrade to Pro for unlimited rules and conditions, several sections per rule, scheduling, and [all condition types]({{ '/sc-docs/conditions/' | relative_url }}).
+The free plan supports **1 active rule with 1 condition**, targeting one section. Upgrade to Pro for unlimited rules and conditions, several sections per rule, scheduling, and [all condition types]({{ '/section-conditions-plus/docs/conditions/' | relative_url }}).

@@ -3,6 +3,7 @@ title: Plans Comparison
 category: Plans
 order: 5
 layout: sc-docs
+redirect_from: /sc-docs/plans/
 ---
 
 Section Conditions + offers two plans.
