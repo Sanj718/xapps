@@ -1,47 +1,20 @@
 ---
 title: Section Conditions + — Conditional Sections & Blocks for Shopify
 layout: default
-description: Show or hide any Shopify theme section or block based on customer tags, cart state, URL parameters, dates, and more. No code required.
+description: Show or hide any Shopify theme section or block based on country, customer, cart, URL parameters, device, day and time, and more. No code required.
 ---
 
 <section class="geo-flow-description">
   <div class="geo-flow-description__content">
     <div class="geo-flow-header">
       <h1 class="geo-flow-heading">
-        <svg
+        <img
+          src="{{ '/assets/section-conditions-icon.png' | relative_url }}"
+          alt=""
           class="geo-flow-heading__icon"
-          xmlns="http://www.w3.org/2000/svg"
-          viewBox="0 0 20 20"
-        >
-          <path
-            fill="currentColor"
-            d="M3.5 6.25c0-1.519 1.231-2.75 2.75-2.75.414 0 .75.336.75.75s-.336.75-.75.75c-.69 0-1.25.56-1.25 1.25 0 .414-.336.75-.75.75s-.75-.336-.75-.75Z"
-          />
-          <path
-            fill="currentColor"
-            d="M3.5 9.25c0-.966.784-1.75 1.75-1.75h9.5c.966 0 1.75.784 1.75 1.75v1.5c0 .966-.784 1.75-1.75 1.75h-9.5c-.966 0-1.75-.784-1.75-1.75v-1.5Zm1.75-.25c-.138 0-.25.112-.25.25v1.5c0 .138.112.25.25.25h9.5c.138 0 .25-.112.25-.25v-1.5c0-.138-.112-.25-.25-.25h-9.5Z"
-          />
-          <path
-            fill="currentColor"
-            d="M3.5 13.75c0 1.519 1.231 2.75 2.75 2.75.414 0 .75-.336.75-.75s-.336-.75-.75-.75c-.69 0-1.25-.56-1.25-1.25 0-.414-.336-.75-.75-.75s-.75.336-.75.75Z"
-          />
-          <path
-            fill="currentColor"
-            d="M13.75 3.5c1.519 0 2.75 1.231 2.75 2.75 0 .414-.336.75-.75.75s-.75-.336-.75-.75c0-.69-.56-1.25-1.25-1.25-.414 0-.75-.336-.75-.75s.336-.75.75-.75Z"
-          />
-          <path
-            fill="currentColor"
-            d="M13.75 16.5c1.519 0 2.75-1.231 2.75-2.75 0-.414-.336-.75-.75-.75s-.75.336-.75.75c0 .69-.56 1.25-1.25 1.25-.414 0-.75.336-.75.75s.336.75.75.75Z"
-          />
-          <path
-            fill="currentColor"
-            d="M11.75 4.25c0 .414-.336.75-.75.75h-2c-.414 0-.75-.336-.75-.75s.336-.75.75-.75h2c.414 0 .75.336.75.75Z"
-          />
-          <path
-            fill="currentColor"
-            d="M11 16.5c.414 0 .75-.336.75-.75s-.336-.75-.75-.75h-2c-.414 0-.75.336-.75.75s.336.75.75.75h2Z"
-          />
-        </svg>
+          width="50"
+          height="50"
+        />
         Section Conditions +
       </h1>
     </div>
@@ -51,9 +24,9 @@ description: Show or hide any Shopify theme section or block based on customer t
       </h2>
       <p>
         Conditionally show or hide any theme section or block — based on
-        customer tags, login state, cart contents, URL parameters, date ranges,
-        and more. No code, no liquid editing. Works inside the Shopify theme
-        editor.
+        country, customer tags, cart contents, URL parameters, device, day and
+        time, and more. Pick sections right on your storefront. No code, no
+        Liquid editing, and no flicker on page load.
       </p>
       <a
         href="https://apps.shopify.com/section-conditions-plus"
@@ -63,6 +36,16 @@ description: Show or hide any Shopify theme section or block based on customer t
         >Install App</a
       >
     </article>
+  </div>
+
+  <div class="geo-flow-description__image">
+    <img
+      src="{{ '/assets/section-conditions-banner.jpeg' | relative_url }}"
+      alt="Section Conditions + app preview"
+      class="geo-flow-description__img"
+      width="1280"
+      height="720"
+    />
   </div>
 </section>
 
@@ -103,10 +86,30 @@ description: Show or hide any Shopify theme section or block based on customer t
       <div class="features__icon">
         <i data-lucide="calendar"></i>
       </div>
-      <h3 class="features__title">Date &amp; Device Conditions</h3>
+      <h3 class="features__title">Date, Time &amp; Device</h3>
       <p class="features__desc">
-        Schedule sections for sales and events with start/end dates, or show
-        content by device type — desktop, tablet, or mobile.
+        Run rules for a campaign's dates, show content only on certain days and
+        hours — like business hours or weekends — or by device type.
+      </p>
+    </div>
+    <div class="features__card">
+      <div class="features__icon">
+        <i data-lucide="map-pin"></i>
+      </div>
+      <h3 class="features__title">Location &amp; Markets</h3>
+      <p class="features__desc">
+        Target by country, continent, language, currency, or Shopify Market —
+        or by the visitor's IP location.
+      </p>
+    </div>
+    <div class="features__card">
+      <div class="features__icon">
+        <i data-lucide="eye"></i>
+      </div>
+      <h3 class="features__title">Pick, Preview &amp; Publish</h3>
+      <p class="features__desc">
+        Click any section or block on your storefront to target it, then preview
+        your store as any visitor before shoppers see it.
       </p>
     </div>
   </div>

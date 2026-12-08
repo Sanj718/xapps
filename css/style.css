@@ -111,6 +111,83 @@ html[data-theme="night"] .theme-toggle:hover {
   color: var(--color-muted);
 }
 
+/* Header link to another xapps app: a small outlined box (icon + name), placed after the
+   nav separator so it reads as "our other app", not as a menu item */
+.app-link {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 3px 10px 3px 4px;
+  border: 1px solid color-mix(in srgb, currentColor 25%, transparent);
+  border-radius: 6px;
+  color: var(--color-text);
+  font-size: 13px;
+  line-height: 1;
+  text-decoration: none;
+  transition: border-color 0.2s ease-in-out;
+}
+
+.app-link:hover {
+  border-color: currentColor;
+}
+
+.app-link__icon {
+  flex-shrink: 0;
+  width: 18px;
+  height: 18px;
+  border-radius: 4px;
+}
+
+/* "By us +1" sticker on the box's top-right corner — one more app from us */
+.app-link__badge {
+  position: absolute;
+  top: -9px;
+  right: -10px;
+  padding: 2px 6px;
+  border-radius: 4px;
+  font-size: 9px;
+  font-weight: 600;
+  line-height: 1.3;
+  color: #fff;
+  background: rgb(231, 56, 180);
+  transform: rotate(6deg);
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.2);
+  white-space: nowrap;
+  pointer-events: none;
+}
+
+/* GeoFlow's icon is drawn: white on its brand gradient, like the home page hero */
+.app-link__icon--geoflow {
+  padding: 2px;
+  color: #fff;
+  background: linear-gradient(
+    to left bottom,
+    rgb(255, 236, 4),
+    rgb(249, 125, 125),
+    rgb(231, 56, 180)
+  );
+}
+
+@media (max-width: 480px) {
+  .app-link {
+    padding: 3px;
+  }
+
+  .app-link > span:not(.app-link__badge) {
+    display: none;
+  }
+
+  .app-link__badge-by {
+    display: none;
+  }
+
+  .app-link__badge {
+    top: -14px;
+    right: -16px;
+  }
+}
+
 nav {
   display: flex;
   gap: 1.5rem;
