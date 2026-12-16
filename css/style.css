@@ -1075,6 +1075,28 @@ html[data-theme="night"] .brands__item:hover img {
   margin-bottom: 2rem;
 }
 
+/* Walkthrough video */
+.demo-video {
+  max-width: 1024px;
+  margin: 0 auto;
+  padding: 3rem 1rem;
+  text-align: center;
+}
+
+.demo-video__sub {
+  max-width: 600px;
+  margin: 0.75rem auto 1.75rem;
+}
+
+.demo-video__player {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  border-radius: 12px;
+  background: #1c0820;
+  box-shadow: 0 20px 50px rgba(28, 8, 32, 0.25);
+}
+
 .features__grid {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
