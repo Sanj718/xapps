@@ -192,6 +192,60 @@ description: Geolocation Flow by xapps — automatic geo-redirects, country sele
   </scroll-carousel>
 </section>
 
+<section class="demo-video">
+  <h2 class="demo-video__heading">See it in action</h2>
+  <p class="demo-video__sub">
+    A 2-minute tour: set up redirects in one sentence with Geo AI, design your
+    popup, and everything in between.
+  </p>
+  <video
+    class="demo-video__player"
+    id="demo-video"
+    controls
+    muted
+    loop
+    playsinline
+    preload="none"
+    poster="/assets/videos/geolocation-flow-walkthrough-poster.jpg"
+  >
+    <source
+      src="/assets/videos/geolocation-flow-walkthrough.mp4"
+      type="video/mp4"
+    />
+    Your browser doesn't support embedded video —
+    <a href="/assets/videos/geolocation-flow-walkthrough.mp4">download it</a>
+    instead.
+  </video>
+</section>
+
+<script>
+  // Play muted inline while the video is on screen; pause when it scrolls away.
+  // It only starts downloading once it comes into view.
+  (function () {
+    var video = document.getElementById("demo-video");
+    if (!video || !("IntersectionObserver" in window)) return;
+    var userPaused = false;
+    video.addEventListener("pause", function () {
+      if (video.dataset.autoPause !== "1") userPaused = true;
+      video.dataset.autoPause = "";
+    });
+    video.addEventListener("play", function () { userPaused = false; });
+    new IntersectionObserver(
+      function (entries) {
+        entries.forEach(function (entry) {
+          if (entry.isIntersecting) {
+            if (!userPaused) video.play().catch(function () {});
+          } else if (!video.paused) {
+            video.dataset.autoPause = "1";
+            video.pause();
+          }
+        });
+      },
+      { threshold: 0.5 }
+    ).observe(video);
+  })();
+</script>
+
 <section class="features">
   <h2 class="features__heading">Features</h2>
   <div class="features__grid">
